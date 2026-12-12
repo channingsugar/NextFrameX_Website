@@ -42,7 +42,7 @@ If frame count, spacing, or format is inconsistent inside one file, work in grou
 
 ## Inversion after the split
 
-Select the split results. Hold `A` and choose Exposure Range 90% as a common starting point. That setting keeps 90% of the width and 90% of the height. Check each frame for interfering color. Sky, snow, and similar pictures can use their own range.
+Select the split results. Hold **A**, point to Exposure Range, scroll to 90% and release to try it. That setting keeps 90% of the width and 90% of the height. Check each frame for interfering color. Sky, snow, and similar pictures can use their own range.
 
 ## Export
 

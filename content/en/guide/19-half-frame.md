@@ -5,7 +5,7 @@ When you copy or scan two half frames together, you can keep them side by side. 
 ## Run Auto on half-frame pairs
 
 1. In the directory, select multiple scans from the same roll. Check that each scan shows two complete pictures side by side.
-2. Hold **A** and choose **Auto**. In the batch dialog, select **These frames are from the same roll**, set **Frame format** to **Half-frame**, and continue.
+2. Hold **A** and release over **Auto Process**. In the batch dialog, select **These frames are from the same roll**, set **Frame format** to **Half-frame**, and continue.
 3. Open a processed scan and press **V** to see the exposure areas. Each box should sit inside its own picture, clear of the central divider, sprocket holes and adjacent frames.
 
 ![Separate exposure boxes around a waterfall on the left and a woodland path on the right, both inside the film edges](../assets/media/half-frame-exposure.webp)

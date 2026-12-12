@@ -1,15 +1,15 @@
-# How to remove dust from infrared and RGB film scans
+# Sprocket detection, perforation fill and dust removal
 
-Check whether the scan includes an infrared channel. NextFrame can use that channel to locate and repair dust. For camera scans and RGB-only files, use on-device AI detection across the frame or in a selected area. For a single speck, use the manual brush.
+When keeping film borders, inspect the perforations before cleaning dust. Version 2.70 improves automatic hole detection. Use infrared data when the scan includes it, or local AI and manual cleanup for camera captures and RGB files.
 
 For scattered dust in an RGB image, start with [automatic dust removal](#automatic-dust-removal). For an infrared scan or dust confined to one area, go to [infrared and local AI cleaning](#infrared-and-local-ai-cleaning).
 
 ## Sprocket fill and borders
 
-1. Crop with Keep Base so the edge codes and sprocket holes you want remain.
-2. Press `G` to turn on sprocket fill, and hold `G` to adjust the threshold.
-3. Zoom in and check missed holes, edge codes, and dark parts of the picture. Lower the threshold if it fills areas it should not.
-4. Crop away the continuous white border outside the base.
+1. Keep the film base and edge codes. Crop out any continuous white strip beyond the film.
+2. Press **G** to enable Perforation Fill. Select **Auto** and inspect both rows of holes, including those next to edge codes.
+3. At 100% zoom, press **G** to compare. Check that the holes turn white while edge lettering, bright lights and white fabric keep their detail.
+4. For unusual borders or missing holes, compare **Full image** with Auto. Hold **G** to adjust the threshold in small steps. Watch one missed hole and one area that must stay unchanged. Undo if the fill spreads into the picture.
 
 Sprocket fill is white. For a motion piece with a border, choose the Border template in Live export. See [Export](10-export.html).
 

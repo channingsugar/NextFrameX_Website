@@ -6,7 +6,7 @@ These two views show the same color negative photographed with a Sony α7R III. 
 
 ## Import the negative
 
-Import the camera RAW into NextFrame. With the automatic processing option selected during first-time setup, NextFrame finds and straightens the frame, determines the exposure range and inverts the negative on import. Open Develop to view the positive. You can also import a whole roll of individual captures together. [What happens automatically on RAW import](03-raw.html)
+Import the camera RAW into NextFrame. With automatic processing and cropping enabled, NextFrame finds and straightens the frame, determines the exposure range and inverts the negative on import. Open Develop to view the positive. You can also import a whole roll of individual captures together. [What happens automatically on RAW import](03-raw.html)
 
 ## Find the two references on the frame
 

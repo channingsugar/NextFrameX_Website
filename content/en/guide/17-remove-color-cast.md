@@ -6,13 +6,13 @@ After inversion, find something that should look neutral in the scene: a gray wa
 
 Compare the clothing and pavement on the left with the same areas on the right. Both lose their blue tint while the trees stay green. A white shirt at sunset, on the other hand, might look right with some warmth. Before adjusting color, press `V` to check the film-base point and exposure range. If a sprocket hole, edge marking or adjacent frame was sampled, [fix the inversion references first](07-inversion.html#dmin).
 
-## Start with the DCMY eyedropper if you have a neutral reference
+## Start with the DRGB eyedropper if you have a neutral reference
 
-Hold `W`, choose the **DCMY eyedropper**, and click an evenly lit neutral patch in the positive preview. In this picture, try a patch of white fabric that still shows texture. Avoid glare and folds catching green light from the trees. NextFrame uses the sample to adjust the inversion. Check another neutral surface and the skin tones. If either shifts the wrong way, undo and sample a different spot. [Eyedropper shortcuts](11-shortcuts.html)
+Hold `W`, choose the **DRGB eyedropper**, and click an evenly lit neutral patch in the positive preview. In this picture, try a patch of white fabric that still shows texture. Avoid glare and folds catching green light from the trees. NextFrame uses the sample to adjust the inversion. Check another neutral surface and the skin tones. If either shifts the wrong way, undo and sample a different spot. [Eyedropper shortcuts](11-shortcuts.html)
 
-## Drag a DCMY waveform when the cast changes with brightness
+## Adjust DRGB if a cast varies with brightness
 
-Suppose the white shirt looks right but the shadow on a gray wall looks green. In the inversion panel, move the left end of **M**, the green channel, a little at a time. Watch the wall and check that the white shirt stays neutral. The left end changes the shadow baseline. The right end changes gain, which is easier to judge in brighter areas. C, M and Y correspond to red, green and blue; D adjusts overall brightness. [Waveform endpoints and channels](08-color.html#drag-the-dcmy-waveforms)
+Suppose a white shirt looks right but a gray wall looks green in shadow. Drag the **G** point horizontally a little. Check the shirt again. Try a small vertical adjustment if you need to balance the highlights against the shadows. [DRGB controls](08-color.html#drag-the-dcmy-waveforms)
 
 ## Use the white-balance eyedropper for an overall warm or cool cast
 

@@ -2,7 +2,9 @@
 
 Check the analysis range first, then white balance and color cast. If the automatic result looks right, do not rebalance it.
 
-![Current NextFrame inversion panel](../assets/media/inversion-panel.webp)
+![Compare the white dress, pavement and skin in two versions of the same frame](../assets/media/cast-street-pair.webp)
+
+Start with the shadows in the dress, then compare the pavement and skin. [Follow the correction on this frame](17-remove-color-cast.html).
 
 ## Analysis range
 
@@ -12,7 +14,7 @@ Press `V` to show the marks. Check whether the exposure range includes sprocket 
 
 Press `T` to apply automatic temperature and tint. If those settings already have adjustments, this key resets them. On a photo you have edited by hand, make a virtual copy first, then compare automatic, reset, and manual results. Press `W` for the white-balance eyedropper, or adjust global, shadows, midtones, and highlights separately in the white-balance panel.
 
-In the inversion panel, lower Color Cast Strength and compare the current value, a lower value, and 0. A lower strength suits a photo where automatic correction went too far. Press `P` to toggle cast correction. Calling cloud correction again needs a network connection.
+In Correction, compare the current color cast strength with a lower value and zero. Press **P** to toggle correction. A new cloud estimate needs a network connection.
 
 Sunset, stage light, and warm indoor light should keep an appropriate amount of the light that was there. The goal is not a completely neutral picture.
 
@@ -20,18 +22,18 @@ Sunset, stage light, and warm indoor light should keep an appropriate amount of 
 
 If fog or a cast remains, check that Dmin landed on the film base. Clear it and sample again if needed. When the steps above do nothing, hold `Q`, choose Dmax, and sample the brightest neutral area that has not clipped. The steps are in [Inversion and sampling](07-inversion.html).
 
-## Drag the DCMY waveforms
+## Adjust the DRGB channels {#drag-the-dcmy-waveforms}
 
-In the inversion panel, drag either end of a waveform. The left end mainly controls the shadow baseline. The right end mainly controls gain. Move a little at a time, then look at shadows, midtones, and highlights.
+Drag the white point in one of the four pads in the inversion panel. Move along one axis first and watch the shadows, midtones and highlights.
 
-| Waveform | Left end | Right end |
+| Pad | Horizontal drag | Vertical drag |
 | --- | --- | --- |
-| D | Overall baseline shift | Overall gain |
-| C | Red-channel shadow end | Red-channel gain |
-| M | Green-channel shadow end | Green-channel gain |
-| Y | Blue-channel shadow end | Blue-channel gain |
+| D | Overall light or offset | Overall slope or gain |
+| R | Red light or offset | Red slope or gain |
+| G | Green light or offset | Green slope or gain |
+| B | Blue light or offset | Blue slope or gain |
 
-If the shadows are green, try lowering the left end of M a little. If the highlights are yellow and short on blue, try raising the right end of Y. After the change, check skin and midtones as well, so fixing one end does not push the other end off. The channel waveforms do not need to overlap.
+If a gray wall looks green, move the G point horizontally a little. Check a white shirt in the same picture. If the highlights also shifted, try a small vertical adjustment on G. Judge the objects in the picture rather than trying to align the histograms.
 
 ## Other color tools
 
@@ -48,6 +50,6 @@ Press `N` to compare before and after. Press `⌘ Z` to undo the latest change.
 
 ## Print, scan LUTs and manual levels
 
-Stack Print in Inversion with a scan look in the LUT panel. Choose None to disable an individual layer. Hold Z to adjust each strength. NF_C, NF_W and X5 pair with a 2383 D65 print look. Hold S to switch color modes.
+Print and the separate LUT can be combined. Turn off the LUT while choosing print material, then decide whether to add a scan look. Hold **Z** to adjust each strength separately. See [Film and paper prints](23-print.html).
 
-If a known neutral surface still has a cast, hold W to select the DCMY picker and sample it. Use the white-balance picker if needed. Press P to compare cast correction on and off. While enabled, use semicolon and apostrophe to adjust its strength. For residual channel bias, adjust the manual master or RGB black, mid and white handles.
+If a known neutral surface still has a cast, hold W to select the DRGB picker and sample it. Use the white-balance picker if needed. Press P to compare cast correction on and off. While enabled, use semicolon and apostrophe to adjust its strength. For residual channel bias, adjust the manual master or RGB black, mid and white handles.

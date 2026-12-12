@@ -1,6 +1,6 @@
-# Density inversion and sampling
+# V4 inversion, exposure range and film-base sampling
 
-The inversion panel controls a negative’s brightness and color through a density-domain conversion and the DCMY settings. Exposure range, Dmin, and Dmax set the analysis area and the reference points.
+In 2.70, choose the inversion algorithm first, then a color mode. Compare film and paper prints with V4 or continue working in V3.
 
 For the optical density equation and a real camera-scan example, see [the color science of film negative conversion](16-density-color-science.html).
 
@@ -8,14 +8,26 @@ For the optical density equation and a real camera-scan example, see [the color 
 
 Film density and transmitted light are related logarithmically. Density-domain inversion works in that relationship, then uses channel baseline, gain, and tone to produce a positive. The controls are not the same as a simple RGB invert.
 
-Press `C` to toggle inversion. Press `S` for automatic alignment. Manual DCMY adjustments are in [Film Color Grading](08-color.html).
+Press **C** to toggle inversion and **S** for automatic alignment. See [Color grading](08-color.html) for manual DRGB adjustments.
+
+## V4 inversion in 2.70 {#v4}
+
+V4 lets you adjust the positive and the final print treatment separately. Start with brightness and channel balance, then choose a print material. If an older frame opens in V3, switch algorithms on a copy first.
+
+1. Select a color negative. Open the inversion panel, check the film type and select **V4** in the algorithm menu. Keep a virtual copy in V3 if you have already graded the frame.
+2. Press **V**. Keep the holder outside the exposure area and place the film-base sample on clear, unexposed film. Start with a generic reference or use a matching [film reference or chart profile](21-chart-reference.html).
+3. Hold **A**, point to Color Mode, scroll through the choices and release. Try **Original** for a starting point or **Film Print** and **Paper Print** for a finished look. Hold **S** to open color modes directly.
+4. Temporarily turn off Print and the separate LUT on both copies. Compare the same gray wall, skin tone and highlight detail. D controls the overall image. R, G and B control individual channels. V4 uses light and slope controls, while V3 uses offset and gain. Matching numbers need not produce matching color.
+5. Once the positive looks balanced, enable [Print](23-print.html) and adjust strength. Fix stray light at the holder before judging print density.
+
+For a new roll, check the default inversion algorithm in Processing Preferences before import. Check the algorithm on existing frames before [processing them together](22-roll-color.html).
 
 ## Exposure range
 
 The exposure range decides which areas are analyzed. It does not change the export boundary.
 
 - Press `A`, then drag on the picture to draw the analysis area.
-- Hold `A` to choose a preset ratio, or choose Auto to process again.
+- Hold **A** and choose a percentage under Exposure Range, or run Auto Process for the full workflow.
 - Press `V` to show or hide the range marks.
 
 Keep the exposure range inside the picture, clear of the film holder, sprocket holes, neighboring frames, and large areas of distracting color.

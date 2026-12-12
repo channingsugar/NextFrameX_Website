@@ -16,8 +16,8 @@ In Develop, the filmstrip is on the left, the preview is in the center, and the 
 
 ## Import and process a negative
 
-1. Open Settings → Processing Preferences and turn on Auto Process.
-2. Under Auto Crop, choose Keep Base or Remove Base.
+1. In setup, **Better color** enables V4, Film Print, automatic print strength and automatic cropping. Choose **Keep current settings** to retain existing preferences. Choose whether to show tips and [calibrate the light](20-light-calibration.html) now or skip it.
+2. In Processing Preferences, check Auto process and Automatic crop method. Choose Keep film base for edge markings, Remove film base for the picture alone, or Don't crop for manual framing later.
 3. Import the photos and wait until processing finishes.
 4. Open Develop. Press `F` to check the crop, and `V` to show the range and sample marks.
 5. Check orientation, edges, and color. To change them, see [Automatic RAW mode](03-raw.html) and [Film Color Grading](08-color.html).
@@ -29,7 +29,7 @@ Slides are imported as the original image, with negative inversion off. See [Sli
 
 Open the destination folder and confirm the count and file names. Check orientation, size, and color in the actual files. For ordinary web sharing, choose SDR, JPEG, and sRGB.
 
-This guide refers to NextFrame 2.62. Shortcuts are shown for macOS. On Windows, use the matching Ctrl combination.
+This guide covers NextFrame 2.70. Shortcuts use macOS notation. On Windows, use the corresponding Ctrl combinations.
 
 ## Follow the beginner tips
 

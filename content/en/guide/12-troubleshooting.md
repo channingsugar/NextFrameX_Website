@@ -4,11 +4,11 @@ Find the symptom, then the check that goes with it.
 
 ## Sprocket holes missed, or the picture filled white
 
-Press `G` to check the switch, and hold `G` to adjust the threshold. Raise it a little when holes are missed. Lower it when the picture or the edge codes are filled by mistake. Zoom in before you confirm.
+Keep the film base and crop away the continuous white edge outside it. Compare Auto and Full image, then hold **G** to fine-tune the threshold. See [Perforation Fill](09-finishing.html).
 
 ## Fog, low contrast, or an obvious cast
 
-Press `V` and check the exposure range and Dmin. Shrink the range if it includes interfering color. If the picture has no black point, try including a little film base. You can place Dmin again on the narrow black edge or in the gap between frames. Clear it if the result gets worse. Then follow [Film Color Grading](08-color.html).
+If haze stays in the same place on different frames, check [light calibration](20-light-calibration.html). Press `V` and check the exposure range and Dmin. Shrink the range if it includes interfering color. If the picture has no black point, try including a little film base. You can place Dmin again on the narrow black edge or in the gap between frames. Clear it if the result gets worse. Then follow [Film Color Grading](08-color.html).
 
 ## Cloud color correction fails
 

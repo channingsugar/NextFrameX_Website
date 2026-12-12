@@ -77,12 +77,12 @@
     {
       "heading": "Grade film with a key and a drag",
       "paragraphs": [
-        "Hold S for color modes, T for white balance or Z for LUT strength. Put the controls you use most on the 2 and 3 dials, or drag the D, C, M and Y waveforms directly.",
-        "To remove a color cast, sample a neutral area with the DCMY eyedropper, then fine-tune white balance if needed."
+        "Hold S for color modes, T for white balance or Z for LUT strength. Put the controls you use most on the 2 and 3 dials, or hold A for the processing dial and drag the DRGB controls directly.",
+        "To remove a color cast, sample a neutral area with the DRGB eyedropper, then fine-tune white balance if needed."
       ],
       "alt": "On-image grading dial and draggable color waveforms",
       "guidePath": "guide/15-controls.html",
-      "guideLabel": "Grade with dials and waveforms",
+      "guideLabel": "Hold A and adjust DRGB",
       "relatedPath": "guide/17-remove-color-cast.html",
       "relatedLabel": "How to remove a color cast"
     },
@@ -92,8 +92,8 @@
         "Keep film color true to life or give it your own look. Hold S to choose a color mode, then pick a scan style or load your own LUT. Hold Z to adjust its strength."
       ],
       "alt": "The same film photograph shown with three scan looks",
-      "guidePath": "guide/08-color.html#print-scan-luts-and-manual-levels",
-      "guideLabel": "Set up print and scan LUTs",
+      "guidePath": "guide/23-print.html",
+      "guideLabel": "Compare film and paper prints",
       "anchor": "feature-07"
     },
     {

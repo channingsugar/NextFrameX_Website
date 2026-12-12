@@ -29,7 +29,7 @@ While typing in a text field, letter keys type characters. A dialog, curve edit,
 | ⌘ + C ／ ⌘ + V | Copy / paste settings (paste opens the choice panel) |
 | E | Dust removal |
 | W | White-balance eyedropper |
-| Hold W | Select the DCMY or white balance eyedropper |
+| Hold W | Select the DRGB or white balance eyedropper |
 | T | Automatic temperature and tint (toggle) |
 | Hold T | Temperature and tint |
 | Z | Automatic tone (toggle) |
@@ -43,7 +43,7 @@ While typing in a text field, letter keys type characters. A dialog, curve edit,
 | ⌘ + S | Open export |
 | C | Toggle inversion |
 | S | Automatic alignment (inversion wand) |
-| Hold S | Color modes, including NF_C, NF_W and X5 |
+| Hold S | Choose a color mode for V3 or V4 |
 ## Masks
 
 | Key | Action |
@@ -98,8 +98,8 @@ While typing in a text field, letter keys type characters. A dialog, curve edit,
 | 9 ／ 0 | Color ± (0.05, Shift 0.5) |
 | ; ／ ' | Color-cast strength ± (while cast correction is on; 0.05, Shift 0.5) |
 | Q | Sample Dmin (hold Q to choose Dmax) |
-| A | Draw the exposure range (hold for presets) |
-| Hold A | Exposure-range preset / automatic processing |
+| A | Draw the exposure area. Press again to cancel selection |
+| Hold A | [Processing dial](15-controls.html#a-wheel) for Auto Process, crop, exposure range and color mode |
 | P | Toggle color-cast correction |
 ## Curves
 
@@ -120,4 +120,4 @@ The filmstrip and the mask list both use `⌘ A`, `⌘ D`, and similar combinati
 
 ## Version
 
-This table matches 2.62.0. For other versions, also read the shortcut list inside the app.
+These shortcuts refer to 2.70. Some depend on the active tool and selection.

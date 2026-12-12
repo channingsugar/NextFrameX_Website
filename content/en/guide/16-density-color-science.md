@@ -18,9 +18,9 @@ In this camera scan, follow the top edge. There is film between the holes and ar
 
 ## Separate exposure from a color cast
 
-The D control adjusts the overall density baseline and gain. C, M, and Y affect the red, green, and blue channels respectively. The left end of each waveform controls its baseline and the right end its gain. A gray shadow that looks green and a white highlight that looks green can need different adjustments.
+D adjusts the whole image. R, G and B adjust red, green and blue. In V4, drag horizontally for light and vertically for slope. When adjusting a gray wall, check a white shirt and dark hair to see how both ends of the channel respond.
 
-Start with the automatically converted frame. If a subject you know to be neutral has a cast, first check the sample and analysis area. Try the DCMY eyedropper on that neutral subject and inspect both shadows and highlights. Fine-tune white balance if necessary. The grass in the example is a poor neutral reference. For the controls, see [color adjustments](08-color.html).
+Start with the automatically converted frame. If a subject you know to be neutral has a cast, first check the sample and analysis area. Try the DRGB eyedropper on that neutral subject and inspect both shadows and highlights. Fine-tune white balance if necessary. The grass in the example is a poor neutral reference. For the controls, see [color adjustments](08-color.html).
 
 ## What can this example tell you about accuracy?
 

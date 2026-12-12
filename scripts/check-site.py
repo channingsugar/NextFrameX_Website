@@ -58,9 +58,9 @@ zh_index,en_index=load_index('search-index.js'),load_index('search-index-en.js')
 assert len(zh_index)==len(en_index)==len(expected)
 assert {'03-raw','04-strip','07-inversion','16-density-color-science'} <= {a['slug'] for a in en_index}
 assert [a['slug'] for a in zh_index]==[a['slug'] for a in en_index]
-for query in ['Dmin','齿孔','DCMY','快捷键']:
+for query in ['Dmin','齿孔','DRGB','快捷键','光源校准','色卡采样','共享色彩分析','V4','相纸印片','长按 A','RGB合成']:
  assert any(query.lower() in (a['title']+a['text']).lower() for a in zh_index),query
-for query in ['Dmin','sprocket','DCMY','shortcut']:
+for query in ['Dmin','sprocket','DRGB','shortcut','flat field','color chart','share color analysis','V4','paper print','hold A','RGB Composite']:
  assert any(query.lower() in (a['title']+a['text']).lower() for a in en_index),query
 for f in pages:
  text=f.read_text()

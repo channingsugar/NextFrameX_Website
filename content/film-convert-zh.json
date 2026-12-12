@@ -79,11 +79,11 @@
       "heading": "一键式调色",
       "paragraphs": [
         "调整参数时，点鼠标点到手酸？长按快捷键，就能在转盘中调色。长按 S 换色彩模式，长按 T 调白平衡，长按 Z 调 LUT 强度。",
-        "常用参数可以放进 2、3 两个自定义转盘。D、C、M、Y 四条波形也可以直接拖动。遇到偏色，先用 DCMY 吸管取中性区域，再按需要微调白平衡，移除色偏。"
+        "常用参数可以放进 2、3 两个自定义转盘。长按 A 打开处理转盘，也可直接拖动 D、R、G、B 控制点。遇到偏色，先用 DRGB 吸管取中性区域，再按需要微调白平衡，移除色偏。"
       ],
       "alt": "照片上的快捷键转盘和可拖动的调色波形",
       "guidePath": "guide/15-controls.html",
-      "guideLabel": "使用转盘和波形调色",
+      "guideLabel": "长按 A 与 DRGB 调色",
       "relatedPath": "guide/17-remove-color-cast.html",
       "relatedLabel": "看偏色怎么修复"
     },
@@ -93,8 +93,8 @@
         "胶片的颜色可以标准，也可以个性。长按 S 选择颜色模式，叠加不同扫描风格，也可以载入自己的 LUT。长按 Z 即可调整强度。"
       ],
       "alt": "同一幅照片在三种扫描风格下的颜色对照",
-      "guidePath": "guide/08-color.html#lut",
-      "guideLabel": "设置印片与扫描 LUT",
+      "guidePath": "guide/23-print.html",
+      "guideLabel": "电影印片与相纸印片",
       "anchor": "feature-07"
     },
     {

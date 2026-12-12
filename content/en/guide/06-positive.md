@@ -14,6 +14,6 @@ If import preferences turn inversion on directly, check a slide after import and
 
 ## Black-and-white negatives
 
-Import and invert them as negatives. After the crop and analysis range look right, press `B` to turn on grayscale. Use the D waveform, tone controls, and curves for the light-to-dark relationship. For a tinted black-and-white look, turn grayscale off and use color grading.
+Import and invert them as negatives. After the crop and analysis range look right, press `B` to turn on grayscale. Use the D pad, tone controls, and curves for the light-to-dark relationship. For a tinted black-and-white look, turn grayscale off and use color grading.
 
 Zoom in on highlights and shadows, then add sharpening, glow, and grain if you want them.

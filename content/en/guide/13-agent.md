@@ -33,4 +33,4 @@ The current MCP export command opens NextFrame’s export window. You choose the
 
 ## Optional review tools
 
-Compatible builds offer DCMY sampling, manual levels, two LUT layers, local dust repair, four-image stitching and film-border previews. Check the tool list for your connected build.
+Compatible builds offer DRGB sampling, manual levels, two LUT layers, local dust repair, four-image stitching and film-border previews. Check the tool list for your connected build.

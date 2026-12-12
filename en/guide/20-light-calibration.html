@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Light calibration for uneven backlighting and haze · NextFrame</title><meta name="description" content="Does the same corner look washed out or tinted on every frame? Remove the film and photograph the light source. Light Correction in NextFrame 2.70 compensates for brightness and color variations that stay fixed in the camera setup."><link rel="canonical" href="https://www.filmmmer.com/en/guide/20-light-calibration.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.filmmmer.com/guide/20-light-calibration.html"><link rel="alternate" hreflang="en" href="https://www.filmmmer.com/en/guide/20-light-calibration.html"><link rel="alternate" hreflang="x-default" href="https://www.filmmmer.com/guide/20-light-calibration.html"><meta property="og:title" content="Light calibration for uneven backlighting and haze · NextFrame"><meta property="og:description" content="Does the same corner look washed out or tinted on every frame? Remove the film and photograph the light source. Light Correction in NextFrame 2.70 compensates for brightness and color variations that stay fixed in the camera setup."><meta property="og:type" content="website"><meta property="og:url" content="https://www.filmmmer.com/en/guide/20-light-calibration.html"><meta property="og:image" content="https://www.filmmmer.com/assets/media/workspace.webp"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="zh_CN"><link rel="icon" href="../../assets/imgs/opt/icon.webp"><meta name="theme-color" content="#f7f7f7"><link rel="stylesheet" href="../../assets/css/site.css?v=44a2ef603e"><script defer src="../../assets/js/search-index-en.js?v=ea2a4c775b"></script><script>window.NF_UI={"searchEmpty":"No matches. Try “crop”, “Dmin”, or “shortcut”.","lightbox":"View larger image","close":"Close ×","zoom":"Enlarge: "}</script><script defer src="../../assets/js/site.js?v=cfe466da77"></script></head><body><a class="skip" href="#main">Skip to content</a><header class="site-nav"><div class="nav-inner wrap"><a class="brand" href="../index.html" aria-label="NextFrame home"><img src="../../assets/imgs/opt/icon.webp" width="30" height="30" alt="">NextFrame</a><nav class="nav-links" aria-label="Primary"><a class="nav-home" href="../index.html#intro">Product</a><a href="../guide/index.html">Guide</a><a class="lang-switch" href="../../guide/20-light-calibration.html" hreflang="zh-Hans" lang="zh-Hans" aria-label="切换到中文">中文</a><a class="nav-download" href="../download/index.html">Download ↗</a></nav></div></header><main id="main"><div class="guide-layout wrap"><aside class="guide-sidebar"><h2>Guide</h2><label class="sr-only" for="doc-search">Search the guide</label><input id="doc-search" class="doc-search" type="search" placeholder="Search the guide, for example Dmin" autocomplete="off"><div class="search-results" aria-live="polite"></div><details open><summary>Chapters</summary><nav aria-label="Guide chapters"><a href="01-start.html" >Getting started</a><a href="02-workflows.html" >Choose a workflow</a><a href="20-light-calibration.html" aria-current="page">Light calibration for uneven backlighting and haze</a><a href="03-raw.html" >What happens when you import camera-scanned RAW negatives?</a><a href="22-roll-color.html" >Process a roll and share color analysis</a><a href="04-strip.html" >How to split a film strip scan into individual frames</a><a href="19-half-frame.html" >Half-frame mode: process two pictures in one scan</a><a href="05-masks.html" >Absolute masks on a strip</a><a href="06-positive.html" >Slides and black-and-white negatives</a><a href="18-negative-to-positive.html" >How a film negative becomes a positive</a><a href="07-inversion.html" >V4 inversion, exposure range and film-base sampling</a><a href="21-chart-reference.html" >Film reference or a measured color chart?</a><a href="16-density-color-science.html" >The color science of film negative conversion</a><a href="08-color.html" >Film Color Grading</a><a href="23-print.html" >Film prints and paper prints</a><a href="17-remove-color-cast.html" >How to remove a color cast from scanned film negatives</a><a href="09-finishing.html" >Sprocket detection, perforation fill and dust removal</a><a href="10-export.html" >Batch, HDR, and LIVE export</a><a href="15-controls.html" >Hold A for the processing dial and adjust DRGB</a><a href="11-shortcuts.html" >Keyboard shortcuts</a><a href="13-agent.html" >Connecting an agent</a><a href="14-capture.html" >File formats and tethered capture</a><a href="24-rgb-capture.html" >RGB capture, compositing and inversion</a><a href="12-troubleshooting.html" >Troubleshooting</a></nav></details></aside><article class="article"><span class="eyebrow">NEXTFRAME / Guide</span><h1>Light calibration for uneven backlighting and haze</h1><p class="lead">Does the same corner look washed out or tinted on every frame? Remove the film and photograph the light source. Light Correction in NextFrame 2.70 compensates for brightness and color variations that stay fixed in the camera setup.</p><p class="meta">English guide · Updated 2026-12-13 · Controls reference 2.70</p><div class="prose"><h2 id="identify-the-cause">Identify the cause</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>First check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The same edge looks bright, dark or tinted across unrelated frames</td>
+<td>Measure a flat field</td>
+</tr>
+<tr>
+<td>Haze follows the holder opening and fades when you cover the exposed panel</td>
+<td>Mask stray light before taking the calibration shot</td>
+</tr>
+<tr>
+<td>A halo follows a streetlight in the picture</td>
+<td>Check the negative, lens reflections and exposure. A flat field cannot recover clipped detail</td>
+</tr>
+</tbody>
+</table>
+<h2 id="capture-a-white-flat-field">Capture a white flat field</h2>
+<ol>
+<li>Focus and frame a negative as usual. Lock the camera in place. Note the lens, aperture, light level and holder position.</li>
+<li>Remove the film. Leave the holder, masks and diffuser in place. Keep the same focus, camera orientation and aspect ratio.</li>
+<li>Shoot an empty RAW exposure. Leave headroom in every channel, including the brightest area. Check for dust, shadows and reflections before continuing.</li>
+</ol>
+<h2 id="measure-and-apply-the-profile">Measure and apply the profile</h2>
+<ol>
+<li>Choose <strong>Add Light Calibration</strong> during setup, or go to <strong>Light &amp; Lens → Light Correction</strong> in Develop and click the sun icon beside Calibration.</li>
+<li>Choose <strong>White Flat Field → Choose Empty Exposure</strong> and load the file. Name it after the setup, for example “Panel 1 · 60 mm · f/8 · 135”. Click <strong>Measure &amp; Save</strong>.</li>
+<li>Return to a developed frame. Switch Calibration between Off and your profile. Compare the center and corners of an even sky or wall.</li>
+<li>Check a second scene. If both improve, set the default light profile in Processing Preferences or choose it for <a href="22-roll-color.html">one batch</a>.</li>
+</ol>
+<p>Measure again after changing the lens, aperture, panel position or magnification. If the camera, lens or aspect ratio does not match, check the source files. If dark corners turn bright, switch the profile off and check for previous corrections.</p>
+<h2 id="using-an-rgb-panel">Using an RGB panel</h2>
+<p>For a single RAW captured with all three lights on, choose <strong>RGB Lamp Calibration</strong>. Remove the film and take three empty RAW exposures, lighting only red, green and blue in turn. Expose the main channel in each shot well without clipping. Load the files in the matching slots.</p>
+<p>If you leave the negative in place and shoot it three times, follow <a href="24-rgb-capture.html">RGB capture and compositing</a>. Empty exposures calibrate the setup. Exposures through the film form the picture.</p></div><nav class="doc-pagination" aria-label="Nearby chapters"><a href="02-workflows.html">← Choose a workflow</a><a href="03-raw.html">What happens when you import camera-scanned RAW negatives? →</a></nav></article><aside class="toc"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#identify-the-cause">Identify the cause</a></li>
+<li><a href="#capture-a-white-flat-field">Capture a white flat field</a></li>
+<li><a href="#measure-and-apply-the-profile">Measure and apply the profile</a></li>
+<li><a href="#using-an-rgb-panel">Using an RGB panel</a></li>
+</ul>
+</div>
+</aside></div></main><footer class="site-footer"><div class="wrap footer-row"><span>© 2026 NextFrame Studio · Made for film photographers</span><div class="footer-links"><a href="../guide/index.html">Guide</a><a href="../guide/updates.html">Updates</a><a href="https://www.xiaohongshu.com/user/profile/5fa7aad30000000001005466" target="_blank" rel="noopener noreferrer">Xiaohongshu ↗</a><a href="https://beian.miit.gov.cn" target="_blank" rel="noopener noreferrer">浙ICP备2026017032号</a></div></div></footer></body></html>

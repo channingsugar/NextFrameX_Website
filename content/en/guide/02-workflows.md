@@ -1,6 +1,19 @@
 # Choose a workflow
 
-Pick a path from the film type.
+Choose a workflow by task or file type. Here are eight ways to get started with 2.70.
+
+## Common tasks in 2.70
+
+| Goal | Start here |
+| --- | --- |
+| Correct haze or color shading in a fixed area | [Measure a flat field](20-light-calibration.html) |
+| Choose a stock or measure a chart | [Film reference and chart sampling](21-chart-reference.html) |
+| Keep skin tones consistent across a roll | [Batch processing and shared analysis](22-roll-color.html) |
+| Compare V4 with V3 | [Choose an inversion algorithm](07-inversion.html#v4) |
+| Compare motion-picture stock and paper | [Print strength, density and grade](23-print.html) |
+| Retain edge codes and correct missed holes | [Perforation detection and fill](09-finishing.html) |
+| Change crop, exposure area or color mode | [Hold A for the processing dial](15-controls.html#a-wheel) |
+| Photograph the same frame under three lights | [RGB capture, compositing and inversion](24-rgb-capture.html) |
 
 ## Which path
 

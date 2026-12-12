@@ -32,3 +32,7 @@ If you already have camera-control software, let it save photos to a local folde
 5. Use Pause, Resume, or Close on the floating status bar to control watching.
 
 Shoot one test file first. Confirm the save location, format, and automatic processing, then shoot the rest of the roll.
+
+## Three exposures or a flat field?
+
+For separate red, green and blue exposures through one negative, use [RGB capture and compositing](24-rgb-capture.html). For one shot with all three lights on, remove the film before taking the [light calibration exposures](20-light-calibration.html).
