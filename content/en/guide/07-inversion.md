@@ -12,8 +12,6 @@ Press **C** to toggle inversion and **S** for automatic alignment. See [Color gr
 
 ## V4 inversion in 2.70 {#v4}
 
-V4 lets you adjust the positive and the final print treatment separately. Start with brightness and channel balance, then choose a print material. If an older frame opens in V3, switch algorithms on a copy first.
-
 1. Select a color negative. Open the inversion panel, check the film type and select **V4** in the algorithm menu. Keep a virtual copy in V3 if you have already graded the frame.
 2. Press **V**. Keep the holder outside the exposure area and place the film-base sample on clear, unexposed film. Start with a generic reference or use a matching [film reference or chart profile](21-chart-reference.html).
 3. Hold **A**, point to Color Mode, scroll through the choices and release. Try **Original** for a starting point or **Film Print** and **Paper Print** for a finished look. Hold **S** to open color modes directly.
