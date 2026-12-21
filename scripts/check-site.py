@@ -37,18 +37,19 @@ for expected in ['https://pan.baidu.com/s/1gGiIIDEMDAdubAJYSAp9ZQ?pwd=55b5','htt
  if expected not in all_html:errors.append('Missing destination '+expected)
 mas='https://apps.apple.com/us/app/nextframe-digital-darkroom/id6749921585?mt=12'
 for f in pages:
- if (mas in pages[f].refs) != (f.relative_to(ROOT).as_posix() in ('index.html','download/index.html','en/index.html','en/download/index.html')):
-  errors.append(f'{f.name}: missing or unexpected App Store entry')
+ path=f.relative_to(ROOT).as_posix()
  html=f.read_text()
- templates=re.findall(r'<template data-mainland-download>(.*?)</template>',html,re.S)
- visible=re.sub(r'<template data-mainland-download>.*?</template>','',html,flags=re.S)
- if f.relative_to(ROOT).as_posix() in ('download/index.html','en/download/index.html'):
-  if not all(token in visible for token in (mas,'pan.baidu.com/s/1gGiIIDEMDAdubAJYSAp9ZQ?pwd=55b5','data-copy-code','>55b5<')):
-   errors.append(f'{f}: missing public download option or code')
- elif 'pan.baidu.com' in visible:errors.append(f'{f}: unexpected Netdisk link')
- expected_templates={'index.html':2}.get(f.relative_to(ROOT).as_posix(),0)
- if len(templates)!=expected_templates or any('pan.baidu.com' not in section for section in templates):
-  errors.append(f'{f}: mainland download alternatives')
+ pattern=r'<template data-overseas-store="(replace|add)">(.*?)</template>'
+ templates=re.findall(pattern,html,re.S)
+ visible=re.sub(pattern,'',html,flags=re.S)
+ modes={'en/index.html':['replace','replace'],'en/download/index.html':['add']}.get(path,[])
+ if mas in visible or [mode for mode,_ in templates]!=modes or any(mas not in section for _,section in templates):
+  errors.append(f'{f}: unexpected or missing overseas App Store entry')
+ expected={'index.html':2,'en/index.html':2,'download/index.html':1,'en/download/index.html':1}.get(path,0)
+ if visible.count('https://pan.baidu.com/s/1gGiIIDEMDAdubAJYSAp9ZQ?pwd=55b5')!=expected:
+  errors.append(f'{f}: unexpected or missing default Netdisk link')
+ if path in ('download/index.html','en/download/index.html') and not all(token in visible for token in ('data-copy-code','>55b5<')):
+  errors.append(f'{f}: missing access code')
 for lang in ('zh','en'):
  locales_folder = 'content/guide' if lang=='zh' else 'content/en/guide'
  bundle=json.loads((ROOT/f'assets/js/guide-{lang}.json').read_text())

@@ -228,20 +228,19 @@ def build_lang(loc, articles):
     for n,item in enumerate(manifest['features'],1):
         asset = item.get('englishAsset', item['asset']) if loc['id'] == 'en' else item['asset']
         raw[f'FEATURE_{n:02}'] = img(asset, alts['features'][n-1], asset_prefix)
-    def download_choice(store, mainland):
-        if loc['id'] == 'en':
-            return store
-        return store + '<template data-mainland-download>' + mainland + '</template>'
-
     def download_button(url, label, style):
         return f'<a class="{style}" href="{esc(url)}">{esc(label)}</a>'
 
     d = loc['download']
     for key, style in [('HERO_DOWNLOAD','button light'), ('BANNER_DOWNLOAD','button')]:
-        store_button = download_button(MAC_APP_STORE, d['storeCta'], style)
-        mainland_button = download_button(DOWNLOAD, d['cta'], style) if loc['id']=='zh' else ''
-        raw[key] = download_choice(store_button, mainland_button)
-    raw['STORE_BUTTON'] = download_button(MAC_APP_STORE, d['storeCta'], 'button')
+        raw[key] = download_button(DOWNLOAD, d['cta'], style)
+        if loc['id'] == 'en':
+            store = download_button(MAC_APP_STORE, d['storeCta'], style)
+            raw[key] += f'<template data-overseas-store="replace">{store}</template>'
+    raw['STORE_BUTTON'] = ''
+    if loc['id'] == 'en':
+        store = download_button(MAC_APP_STORE, d['storeCta'], 'button')
+        raw['STORE_BUTTON'] = f'<template data-overseas-store="add"><div class="actions">{store}</div></template>'
     home=apply_template((ROOT/'templates/home.html').read_text(), loc, raw)
     download=apply_template((ROOT/'templates/download.html').read_text(), loc, raw)
     download_path=prefix+'download/index.html'

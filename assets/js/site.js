@@ -46,20 +46,22 @@
     }));
   }
   const ui=window.NF_UI||{};
-  const mainlandChoices = document.querySelectorAll('template[data-mainland-download]');
-  if (mainlandChoices.length) {
+  const storeChoices = document.querySelectorAll('template[data-overseas-store]');
+  if (storeChoices.length) {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 5000);
     fetch('https://api.country.is/', {
       signal: controller.signal, credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store'
     }).then(async response => {
-      if (!response.ok || (await response.json()).country !== 'CN') return;
-      for (const choice of mainlandChoices) {
-        choice.previousElementSibling.replaceWith(choice.content.cloneNode(true));
-        choice.remove();
+      if (!response.ok) return;
+      const country = (await response.json()).country?.trim().toUpperCase();
+      if (!/^[A-Z]{2}$/.test(country) || country === 'CN' || country === 'ZZ') return;
+      for (const choice of storeChoices) {
+        if (choice.dataset.overseasStore === 'replace') choice.previousElementSibling.remove();
+        choice.replaceWith(choice.content);
       }
     }).catch(() => {
-      // Keep the default App Store link when the region is unavailable.
+      // Keep the Netdisk link only when the region is unavailable.
     }).finally(() => clearTimeout(timeout));
   }
   const copyButton = document.querySelector('[data-copy-code]');
