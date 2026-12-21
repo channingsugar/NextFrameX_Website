@@ -58,19 +58,19 @@
         choice.previousElementSibling.replaceWith(choice.content.cloneNode(true));
         choice.remove();
       }
-      const copyButton = document.querySelector('[data-copy-code]');
-      if (copyButton) copyButton.addEventListener('click', async () => {
-        try {
-          await navigator.clipboard.writeText('55b5');
-          copyButton.textContent = ui.copied;
-        } catch {
-          copyButton.textContent = ui.copyFail;
-        }
-      });
     }).catch(() => {
       // Keep the default App Store link when the region is unavailable.
     }).finally(() => clearTimeout(timeout));
   }
+  const copyButton = document.querySelector('[data-copy-code]');
+  if (copyButton) copyButton.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText('55b5');
+      copyButton.textContent = ui.copied;
+    } catch {
+      copyButton.textContent = ui.copyFail;
+    }
+  });
   const navDetails=document.querySelector('.guide-sidebar details');
   if(navDetails){const wide=matchMedia('(min-width: 701px)');navDetails.open=wide.matches;wide.addEventListener('change',e=>{navDetails.open=e.matches;});}
   const search=document.querySelector('.doc-search'), results=document.querySelector('.search-results');

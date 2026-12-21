@@ -241,12 +241,7 @@ def build_lang(loc, articles):
         store_button = download_button(MAC_APP_STORE, d['storeCta'], style)
         mainland_button = download_button(DOWNLOAD, d['cta'], style) if loc['id']=='zh' else ''
         raw[key] = download_choice(store_button, mainland_button)
-    store_button = download_button(MAC_APP_STORE, d['storeCta'], 'button')
-    store_details = f'<div class="actions">{store_button}</div>'
-    mainland_details = ''
-    if loc['id'] == 'zh':
-        mainland_details = apply_template((ROOT/'templates/mainland-download.html').read_text(), loc, raw)
-    raw['DOWNLOAD_DETAILS'] = download_choice(store_details, mainland_details)
+    raw['STORE_BUTTON'] = download_button(MAC_APP_STORE, d['storeCta'], 'button')
     home=apply_template((ROOT/'templates/home.html').read_text(), loc, raw)
     download=apply_template((ROOT/'templates/download.html').read_text(), loc, raw)
     download_path=prefix+'download/index.html'

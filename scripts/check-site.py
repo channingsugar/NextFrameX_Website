@@ -42,8 +42,11 @@ for f in pages:
  html=f.read_text()
  templates=re.findall(r'<template data-mainland-download>(.*?)</template>',html,re.S)
  visible=re.sub(r'<template data-mainland-download>.*?</template>','',html,flags=re.S)
- if 'pan.baidu.com' in visible:errors.append(f'{f}: unguarded Netdisk link')
- expected_templates={'index.html':2,'download/index.html':1}.get(f.relative_to(ROOT).as_posix(),0)
+ if f.relative_to(ROOT).as_posix() in ('download/index.html','en/download/index.html'):
+  if not all(token in visible for token in (mas,'pan.baidu.com/s/1gGiIIDEMDAdubAJYSAp9ZQ?pwd=55b5','data-copy-code','>55b5<')):
+   errors.append(f'{f}: missing public download option or code')
+ elif 'pan.baidu.com' in visible:errors.append(f'{f}: unexpected Netdisk link')
+ expected_templates={'index.html':2}.get(f.relative_to(ROOT).as_posix(),0)
  if len(templates)!=expected_templates or any('pan.baidu.com' not in section for section in templates):
   errors.append(f'{f}: mainland download alternatives')
 for lang in ('zh','en'):
