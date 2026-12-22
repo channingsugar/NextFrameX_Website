@@ -175,6 +175,8 @@
     "h1": "Your next darkroom.",
     "lead": "Install NextFrame and start with one frame.",
     "cardEyebrow": "NEXTFRAME",
+    "macLabel": "Mac Version",
+    "windowsLabel": "Windows Version",
     "storeCta": "Download on the Mac App Store",
     "cardTitle": "Download NextFrame",
     "cardBody": "Access code",

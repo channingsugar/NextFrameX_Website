@@ -238,7 +238,11 @@ def build_lang(loc, articles):
     raw['STORE_BUTTON'] = ''
     if loc['id'] == 'en':
         store = download_button(MAC_APP_STORE, d['storeCta'], 'button')
-        raw['STORE_BUTTON'] = f'<template data-overseas-store="add"><div class="actions">{store}</div></template>'
+        raw['STORE_BUTTON'] = (
+            '<template data-overseas-store="add">'
+            f'<div class="actions" data-mac="{esc(d["macLabel"])}" data-windows="{esc(d["windowsLabel"])}">'
+            f'{store}</div></template>'
+        )
     home=apply_template((ROOT/'templates/home.html').read_text(), loc, raw)
     download=apply_template((ROOT/'templates/download.html').read_text(), loc, raw)
     download_path=prefix+'download/index.html'

@@ -56,6 +56,9 @@
       if (!response.ok) return;
       const country = (await response.json()).country?.trim().toUpperCase();
       if (!/^[A-Z]{2}$/.test(country) || country === 'CN' || country === 'ZZ') return;
+      const labels = storeChoice.content.firstElementChild.dataset;
+      storeChoice.parentElement.querySelector('[data-store-label]').textContent = labels.mac;
+      storeChoice.parentElement.querySelector('[data-netdisk-label]').textContent = labels.windows;
       storeChoice.replaceWith(storeChoice.content);
     }).catch(() => {
       // Keep the Netdisk link only when the region is unavailable.
