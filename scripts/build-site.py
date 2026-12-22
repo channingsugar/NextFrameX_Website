@@ -235,8 +235,10 @@ def build_lang(loc, articles):
     home_url, home_label = ('download/index.html', loc['chrome']['navDownload']) if loc['id']=='en' else (DOWNLOAD, d['cta'])
     raw['HERO_DOWNLOAD'] = download_button(home_url, home_label, 'button light')
     raw['BANNER_DOWNLOAD'] = download_button(home_url, home_label, 'button')
-    raw['STORE_BUTTON'] = ''
+    raw['STORE_LABEL'] = raw['STORE_DIVIDER'] = raw['STORE_BUTTON'] = ''
     if loc['id'] == 'en':
+        raw['STORE_LABEL'] = f'<span class="eyebrow" data-store-label>{esc(d["cardEyebrow"])}</span>'
+        raw['STORE_DIVIDER'] = ';padding-top:24px;border-top:1px solid #ccc'
         store = download_button(MAC_APP_STORE, d['storeCta'], 'button')
         raw['STORE_BUTTON'] = (
             '<template data-overseas-store="add">'
