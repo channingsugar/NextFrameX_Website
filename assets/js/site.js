@@ -57,7 +57,10 @@
       const country = (await response.json()).country?.trim().toUpperCase();
       if (!/^[A-Z]{2}$/.test(country) || country === 'CN' || country === 'ZZ') return;
       const labels = storeChoice.content.firstElementChild.dataset;
-      storeChoice.parentElement.querySelector('[data-store-label]').textContent = labels.mac;
+      const macLabel = storeChoice.parentElement.querySelector('[data-store-label]');
+      macLabel.textContent = labels.mac;
+      macLabel.style.margin = '24px 0';
+      storeChoice.before(macLabel);
       storeChoice.parentElement.querySelector('[data-netdisk-label]').textContent = labels.windows;
       storeChoice.replaceWith(storeChoice.content);
     }).catch(() => {
