@@ -46,8 +46,8 @@
     }));
   }
   const ui=window.NF_UI||{};
-  const storeChoices = document.querySelectorAll('template[data-overseas-store]');
-  if (storeChoices.length) {
+  const storeChoice = document.querySelector('template[data-overseas-store="add"]');
+  if (storeChoice) {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 5000);
     fetch('https://api.country.is/', {
@@ -56,10 +56,7 @@
       if (!response.ok) return;
       const country = (await response.json()).country?.trim().toUpperCase();
       if (!/^[A-Z]{2}$/.test(country) || country === 'CN' || country === 'ZZ') return;
-      for (const choice of storeChoices) {
-        if (choice.dataset.overseasStore === 'replace') choice.previousElementSibling.remove();
-        choice.replaceWith(choice.content);
-      }
+      storeChoice.replaceWith(storeChoice.content);
     }).catch(() => {
       // Keep the Netdisk link only when the region is unavailable.
     }).finally(() => clearTimeout(timeout));

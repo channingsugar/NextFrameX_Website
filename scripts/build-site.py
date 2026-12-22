@@ -232,11 +232,9 @@ def build_lang(loc, articles):
         return f'<a class="{style}" href="{esc(url)}">{esc(label)}</a>'
 
     d = loc['download']
-    for key, style in [('HERO_DOWNLOAD','button light'), ('BANNER_DOWNLOAD','button')]:
-        raw[key] = download_button(DOWNLOAD, d['cta'], style)
-        if loc['id'] == 'en':
-            store = download_button(MAC_APP_STORE, d['storeCta'], style)
-            raw[key] += f'<template data-overseas-store="replace">{store}</template>'
+    home_url, home_label = ('download/index.html', loc['chrome']['navDownload']) if loc['id']=='en' else (DOWNLOAD, d['cta'])
+    raw['HERO_DOWNLOAD'] = download_button(home_url, home_label, 'button light')
+    raw['BANNER_DOWNLOAD'] = download_button(home_url, home_label, 'button')
     raw['STORE_BUTTON'] = ''
     if loc['id'] == 'en':
         store = download_button(MAC_APP_STORE, d['storeCta'], 'button')
